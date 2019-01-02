@@ -9,5 +9,7 @@ Then MBlue was born.
 
 # RoadMap
 0.9 Linux Port(current version)
+
 1.0 add FreeRTOS Port
+
 1.1 better debug support
