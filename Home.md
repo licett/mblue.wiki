@@ -8,16 +8,17 @@ So I think if I can build a framework to manage these boring relation between di
 Then MBlue was born.
 
 # RoadMap
-0.9 Linux Port(current version)
-
-1.0 add FreeRTOS Port
-
-1.1 better debug support
+* 0.9 Linux Port(current version)
+* 1.0 add FreeRTOS Port
+* 1.1 better debug support
 
 # What does the demo do?
-This demo creates three tasks(or threads): user task, bus task and log task.
+This demo creates three tasks(or threads)
+* user task
 User task is where we usually place business code.
+* bus task
 Bus task is a core service helping us to do some IPC operations. Meanwhile, bus task also acts as a router in MBlue to send different messages to different tasks.
+* log task
 Log task is a background service and it is easy to see that it receives messages from other tasks and flush information to terminal, files or servers.
 
 Actually, there are two major roles in MBlue: scenarios(user task) and services(user services and system services).
