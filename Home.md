@@ -15,11 +15,16 @@ Then MBlue was born.
 # What does the demo do?
 This demo creates three tasks(or threads)
 * user task
-** User task is where we usually place business code.
-* bus task
-** Bus task is a core service helping us to do some IPC operations. Meanwhile, bus task also acts as a router in MBlue to send different messages to different tasks.
-* log task
-** Log task is a background service and it is easy to see that it receives messages from other tasks and flush information to terminal, files or servers.
 
-Actually, there are two major roles in MBlue: scenarios(user task) and services(user services and system services).
+User task is where we usually place business code.
+* bus task
+
+Bus task is a core service helping us to do some IPC operations. Meanwhile, bus task also acts as a router in MBlue to send different messages to different tasks.
+* log task
+
+Log task is a background service and it is easy to see that it receives messages from other tasks and flush information to terminal, files or servers.
+
+Actually, there are two major roles in MBlue
+* scenarios(user task)
+* services(user services and system services).
 There is only one scenario named "simple_scenario" and two services named "system_bus" and "log" in this demo. And this is a typical model for most embedded projects as well. If the complexity of project grows, we can try to add a few new services to the project such as flash services that implements all operations of flash.  
