@@ -14,6 +14,7 @@ Then MBlue was born.
 
 # FAQ
 1. What does the demo do?
+
 This demo creates three tasks(or threads)
 * user task
 
@@ -33,10 +34,10 @@ There is only one scenario named "simple_scenario" and two services named "syste
 
 2. pros and cons
 
-pros
+    pros
 * easy to change hardware platform and do cost down
 * get great convenience to write business code based on IPC and SUB/PUB bus
 
-cons
+    cons
 * more flash and ram consumption
 * need to be familiar with MBlue(usually several days)
