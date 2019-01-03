@@ -21,7 +21,7 @@ Then MBlue was born.
     User task is where we usually place business code.
 * bus task
 
-    Bus task is a core service helping us to do some IPC operations. Meanwhile, bus task also acts as a router in MBlue to send different messages to different tasks.
+    Bus task is a core service helping us to do some IPC operations. Meanwhile, bus task also acts as a router in MBlue to send different messages to matching tasks.
 * log task
 
     Log task is a background service and it is easy to see that it receives messages from other tasks and flush information to terminal, files or servers.
