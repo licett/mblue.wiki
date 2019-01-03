@@ -26,11 +26,11 @@ Then MBlue was born.
 
     Log task is a background service and it is easy to see that it receives messages from other tasks and flush information to terminal, files or servers.
 
-Actually, there are two major roles in MBlue
+    Actually, there are two major roles in MBlue
 * scenarios(user task)
 * services(user services and system services).
 
-There is only one scenario named "simple_scenario" and two services named "system_bus" and "log" in this demo. And this is a typical model for most embedded projects as well. If the complexity of project grows, we can try to add a few new services to the project such as flash services that implements all operations of flash.  
+There is only one scenario named "simple_scenario" and two services named "system_bus" and "log" in this demo. And this is a typical model for most embedded projects as well. Business code in scenarios usually calls operations within services over MBlue IPC, and receives subscribed events from other services. If the complexity of project grows, we can try to add a few new services to the project such as flash services that implements all operations of flash.  
 
 2. pros and cons
 
