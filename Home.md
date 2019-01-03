@@ -15,7 +15,7 @@ Then MBlue was born.
 # FAQ
 1. What does the demo do?
 
-This demo creates three tasks(or threads)
+    This demo creates three tasks(or threads)
 * user task
 
     User task is where we usually place business code.
