@@ -12,7 +12,8 @@ Then MBlue was born.
 * 1.0 add FreeRTOS Port
 * 1.1 better debug support
 
-# What does the demo do?
+# FAQ
+1. What does the demo do?
 This demo creates three tasks(or threads)
 * user task
 
@@ -29,3 +30,13 @@ Actually, there are two major roles in MBlue
 * services(user services and system services).
 
 There is only one scenario named "simple_scenario" and two services named "system_bus" and "log" in this demo. And this is a typical model for most embedded projects as well. If the complexity of project grows, we can try to add a few new services to the project such as flash services that implements all operations of flash.  
+
+2. pros and cons
+
+pros
+* easy to change hardware platform and do cost down
+* get great convenience to write business code based on IPC and SUB/PUB bus
+
+cons
+* more flash and ram consumption
+* need to be familiar with MBlue(usually several days)
