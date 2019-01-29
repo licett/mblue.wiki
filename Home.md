@@ -18,10 +18,10 @@ Then MBlue was born.
     This demo creates three tasks(or threads)
 * user task
 
-    User task is where we usually place business code.
+    User task is where we usually place business code. Here user task calls log function over asynchronous Inter-task call. Please refer to the definition of LOGGER for more details. 
 * bus task
 
-    Bus task is a core service helping us to do some IPC operations. Meanwhile, bus task also acts as a router in MBlue to send different messages to matching tasks.
+    Bus task is a core service helping us to do some Inter-task calls. Meanwhile, bus task also acts as a router in MBlue to send different messages to matching tasks.
 * log task
 
     Log task is a background service(low priority task) and it is easy to see that it receives messages from other tasks and flush information to terminal, files or servers.
